@@ -1,0 +1,40 @@
+/* Full Page Gradient Background */
+.voice-assistant {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #25ebe8, #9333ea);
+  color: white;
+  text-align: center;
+}
+
+/* Mic Button Styling */
+.mic-btn {
+  font-size: 3rem;         /* Medium size mic */
+  padding: 20px;
+  border-radius: 50%;
+  border: none;
+  background: white;
+  color: #2563eb;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* When mic is active */
+.mic-btn.active {
+  background: #ef4444; /* Red when active */
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.8);
+}
+
+/* Status text */
+.status-text {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  opacity: 0.9;
+}

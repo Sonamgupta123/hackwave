@@ -1,0 +1,227 @@
+
+.normal-user {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  color: #111827;
+}
+
+.normal-user h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Mode buttons (Text / Voice) */
+.mode-btns {
+  /* height:100px;
+  width:100px; */
+  display: flex;
+  justify-content: center;
+  gap: 10rem;
+  margin: 5rem 0 6rem;
+  
+  
+}
+
+.mode-btns button {
+  height:200px;
+  width:200px;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: white;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+  transition: transform 0.05s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mode-btns button:hover {
+  background: #1dd868;
+  box-shadow: 0 10px 22px rgba(29, 78, 216, 0.28);
+}
+
+.mode-btns button:active {
+  transform: translateY(1px);
+}
+
+/* Cards */
+.text-mode,
+.voice-mode {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+/* Headings inside cards */
+.text-mode h3,
+.voice-mode h3 {
+  margin: 0.25rem 0 1rem;
+  font-size: 1.25rem;
+  color: #111827;
+}
+
+/* Inputs */
+.text-mode input[type="text"],
+.text-mode textarea {
+  width: 100%;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  padding: 0.8rem 0.9rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.text-mode input[type="text"]:focus,
+.text-mode textarea:focus {
+  border-color: #2563eb;
+  background: #fff;
+}
+
+.text-mode textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Text mode button */
+.text-mode button {
+  margin-top: 1rem;
+  padding: 0.7rem 1.25rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+  transition: transform 0.05s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.text-mode button:hover {
+  background: #1d4ed8;
+  box-shadow: 0 10px 22px rgba(29, 78, 216, 0.28);
+}
+
+.text-mode button:active {
+  transform: translateY(1px);
+}
+
+/* Text mode reply */
+.text-mode p strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #111827;
+}
+
+.text-mode p {
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.65rem;
+  font-weight: 500;
+}
+
+/* Voice mode mic buttons */
+.voice-mode .mic-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.1rem;
+  margin: 0.25rem 0.5rem 1rem 0;
+  border: none;
+  border-radius: 999px;
+  background: #10b981;      /* green */
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.25);
+  transition: background 0.25s ease, transform 0.05s ease, box-shadow 0.25s ease;
+}
+
+.voice-mode .mic-btn:hover {
+  background: #059669;
+  box-shadow: 0 12px 26px rgba(5, 150, 105, 0.28);
+}
+
+.voice-mode .mic-btn:active {
+  transform: translateY(1px);
+}
+
+/* Active (listening) state turns red with pulse */
+.voice-mode .mic-btn.active {
+  background: #ef4444;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(239, 68, 68, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+/* Output boxes */
+.output {
+  margin-top: 0.75rem;
+  padding: 0.9rem 1rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+}
+
+.output h4 {
+  margin: 0 0 0.35rem 0;
+  font-size: 1rem;
+  color: #374151;
+}
+
+.output p {
+  margin: 0;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* Utility: small reply pill */
+.output .reply-pill {
+  display: inline-block;
+  margin-top: 0.5rem;
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Layout helpers for voice section */
+.voice-mode .output + .output {
+  margin-top: 1rem;
+}
+
+/* Responsive */
+@media (min-width: 700px) {
+  .text-mode,
+  .voice-mode {
+    padding: 1.5rem 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mode-btns {
+    flex-direction: column;
+    align-items: center;
+  }
+  .mode-btns button {
+    width: 100%;
+    max-width: 360px;
+  }
+}
